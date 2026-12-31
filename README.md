@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 82 | 22 |
+| 83 | 22 |
 
 ---
 
@@ -27,10 +27,10 @@
 - [games](#games) (4)
 - [graphs](#graphs) (2)
 - [greedy](#greedy) (36)
-- [implementation](#implementation) (18)
-- [math](#math) (20)
+- [implementation](#implementation) (19)
+- [math](#math) (21)
 - [number theory](#number-theory) (7)
-- [sortings](#sortings) (14)
+- [sortings](#sortings) (15)
 - [strings](#strings) (5)
 - [trees](#trees) (2)
 - [two pointers](#two-pointers) (7)
@@ -253,6 +253,7 @@
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.cpp) |
 | 2293A | [Sticky Key](https://codeforces.com/contest/2293/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2293/A%20-%20Sticky%20Key/solution.cpp) |
 | 2293C | [Suitable Pairs](https://codeforces.com/contest/2293/problem/C) | 1200 | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2293/C%20-%20Suitable%20Pairs/solution.cpp) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | 800 | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
 | 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.cpp) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 | 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.cpp) |
@@ -280,6 +281,7 @@
 | 2284A2 | [15K4JR3B (Hard Version)](https://codeforces.com/contest/2284/problem/A2) | Unrated | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2284/A2%20-%2015K4JR3B%20(Hard%20Version)/solution.cpp) |
 | 2293B | [Divisibility and XOR](https://codeforces.com/contest/2293/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2293/B%20-%20Divisibility%20and%20XOR/solution.cpp) |
 | 2293C | [Suitable Pairs](https://codeforces.com/contest/2293/problem/C) | 1200 | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2293/C%20-%20Suitable%20Pairs/solution.cpp) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | 800 | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
 | 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.cpp) |
 
 ### number theory
@@ -312,6 +314,7 @@
 | 2267D | [Backrooms Hill](https://codeforces.com/contest/2267/problem/D) | 1400 | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2267/D%20-%20Backrooms%20Hill/solution.cpp) |
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.cpp) |
 | 2284B | [Introduction to the Niche Internet](https://codeforces.com/contest/2284/problem/B) | Unrated | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2284/B%20-%20Introduction%20to%20the%20Niche%20Internet/solution.cpp) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | 800 | [C++20 (GCC 13-64)](https://github.com/Lakshya759/CodeForces/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
 
 ### strings
 
