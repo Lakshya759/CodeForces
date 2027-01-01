@@ -1,6 +1,6 @@
 // Problem: B. Introduction to the Niche Internet
 // Contest: Codeforces - Codeforces Round 1132 (Div. 2)
-// URL: https://codeforces.com/contest/2284/problem/B
+// URL: https://codeforces.com/problemset/problem/2284/B
 // Memory Limit: 256 MB
 // Time Limit: 1500 ms
 // 
@@ -32,43 +32,36 @@ int32_t main() {
 	    	cin>>a[i];
 	    }
 	    sort(all(a));
-	    int res=n-k;
-	    vector<int> b;
-	    fori(i,res,n){
-	    	b.push_back(a[i]);
+	    vector<int> res;
+	    fori(i,n-k,n){
+	    	res.push_back(a[i]);
 	    }
-	    ford(i,res-1,0){
-	    	b.push_back(a[i]);
+	    ford(i,n-k-1,0){
+	    	res.push_back(a[i]);
 	    }
-	    int sum=b[0];
-	    int count=0;
+	    // fori(i,0,n){
+	    	// cout<<res[i]<<" ";
+	    // }
+	    // cout<<endl;
+	    double sum=res[0];
+	    int count=1;
 	    fori(i,1,n){
-	    	float avg=float(sum)/float(i);
-	    	if(avg<=float(b[i])){
-	    		// cout<<avg<<" ";
+	    	double avg=sum/(i);
+	    	if(avg<=res[i]){
 	    		count++;
 	    	}
-	    	sum+=b[i];
+	    	sum+=res[i];
 	    }
-	    // cout<<endl;
-	    // for(auto it:b){
-		    	// cout<<it<<" ";
-		    // }
-		    // cout<<endl;
 	    // cout<<count<<endl;
-	    if(count==k-1){
+	    if(count==k){
 	    	cout<<"YES"<<endl;
-		    for(auto it:b){
-		    	cout<<it<<" ";
-		    }
-		    cout<<endl;
+	    	fori(i,0,n){
+	    		cout<<res[i]<<" ";
+	    	}
+	    	cout<<endl;
+	    	continue;
 	    }
-	    else{
-	    	cout<<"NO"<<endl;
-	    }
-	    
-	    
-	    
+	    cout<<"NO"<<endl;
 	    
 	}
  
